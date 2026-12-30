@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | 20대 대학생 포트폴리오 v2</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- 상단 스크롤 진행 바 -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- 상단 네비게이션 -->
+  <header class="header" id="header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">MyPortfolio<span>.</span></a>
+
+      <nav class="nav" id="navMenu">
+        <a href="#about" class="nav-link">소개</a>
+        <a href="#experience" class="nav-link">활동·이력</a>
+        <a href="#projects" class="nav-link">프로젝트</a>
+        <a href="#sns" class="nav-link">SNS</a>
+        <a href="#contact" class="nav-link">메시지</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="테마 변경" title="다크/라이트 모드 전환">
+          🌙
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <span class="badge">20대 대학생 · 예비 크리에이터 &amp; 기획자</span>
+        <h1 class="hero-title">
+          배움을 실행으로 옮기는<br />
+          <span class="highlight">성장형 포트폴리오</span>입니다.
+        </h1>
+        <p class="hero-desc">
+          아이디어를 구조화하고 직접 만들어 보며 배우는 것을 좋아합니다.<br />
+          새로운 도전을 통해 만들어 온 기록과 프로젝트를 한눈에 확인해 보세요.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#experience" class="btn btn-secondary">활동 기록 보기</a>
+        </div>
+
+        <!-- 요약 하이라이트 숫자 -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">3+</span>
+            <span class="stat-label">주요 프로젝트</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">4</span>
+            <span class="stat-label">운영·연결 채널</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num">100%</span>
+            <span class="stat-label">순수 HTML/CSS/JS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 소개 섹션 -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">저를 소개합니다</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-intro">
+            <h3>안녕하세요! 꾸준히 기록하고 실행하는 대학생입니다.</h3>
+            <p>
+              전공 공부와 다양한 대외·개인 프로젝트를 병행하며 문제 해결력과 기획력을 키워가고 있습니다.
+              복잡한 내용을 보기 쉽게 정리하는 일, 그리고 작은 아이디어를 실제 결과물로 완성하는 과정에 큰 흥미를 느낍니다.
+            </p>
+            <p>
+              이 페이지는 개인정보나 민감한 데이터 없이 누구나 쉽게 수정해 사용할 수 있도록 제작된 템플릿입니다.
+              원하는 문구와 링크로 자유롭게 바꿔서 나만의 포트폴리오로 활용해 보세요.
+            </p>
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-label">현재 상태</span>
+                <span class="info-value">대학교 재학 중</span>
+              </div>
+              <div class="info-item">
+                <span class="info-label">핵심 키워드</span>
+                <span class="info-value">#실행력 #트렌드 #꾸준함</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card about-skills">
+            <h3>관심 분야 &amp; 역량</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>콘텐츠 기획 · 스토리보드</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="--width: 85%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>문서 작성 · 데이터 정리</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="--width: 80%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>HTML / CSS / JavaScript</span>
+                  <span>70%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="--width: 70%"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-head">
+                  <span>SNS 채널 운영 · 트렌드 분석</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-track"><div class="skill-fill" style="--width: 75%"></div></div>
+              </div>
+            </div>
+            <div class="skill-tags">
+              <span class="tag">프레젠테이션</span>
+              <span class="tag">팀 협업</span>
+              <span class="tag">숏폼 기획</span>
+              <span class="tag">기초 회계</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 활동 & 이력 타임라인 -->
+    <section class="section section-alt reveal" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Timeline</span>
+          <h2 class="section-title">활동 &amp; 학습 기록</h2>
+          <p class="section-subtitle">주요 학업·대외활동·자격증 목표 등을 자유롭게 채워 넣을 수 있습니다.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2026</span>
+              <h3>숏폼 콘텐츠 기획 &amp; 웹 포트폴리오 제작</h3>
+              <p>신입생 대상 숏폼 스토리보드 기획, HTML/CSS/JavaScript 반응형 웹페이지 제작 실습</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025 ~ 2026</span>
+              <h3>전공 학습 및 실무 기초 자격 준비</h3>
+              <p>회계·문서 작성 프로그램 실습 및 데이터 정리 능력 향상, 팀 프로젝트 협업 경험 축적</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2025</span>
+              <h3>다양한 현장 경험 &amp; 커뮤니케이션</h3>
+              <p>교내·외 행사 및 아르바이트 경험을 통해 빠른 상황 대처력과 대인 소통 역량 강화</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 (3개 + 필터) -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Projects</span>
+          <h2 class="section-title">주요 프로젝트</h2>
+          <p class="section-subtitle">카테고리로 필터링하거나 카드를 클릭해 상세 내용을 확인해 보세요.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="프로젝트 필터">
+          <button class="filter-btn active" data-filter="all">전체</button>
+          <button class="filter-btn" data-filter="content">콘텐츠 기획</button>
+          <button class="filter-btn" data-filter="data">데이터 · 문서화</button>
+          <button class="filter-btn" data-filter="web">웹 제작</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 프로젝트 1 -->
+          <article class="project-card" data-project="1" data-category="content">
+            <div class="project-thumb thumb-1">
+              <span class="project-num">01</span>
+              <span class="project-emoji">🎬</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">콘텐츠 기획</span>
+              <h3 class="project-title">신입생 온보딩 숏폼 캠페인 기획</h3>
+              <p class="project-summary">
+                신입생을 위한 학교생활 꿀팁을 8개의 장면으로 구성한 숏폼 스토리보드 및 캐릭터 기획 프로젝트입니다.
+              </p>
+              <div class="project-meta">
+                <span class="mini-tag">스토리보드</span>
+                <span class="mini-tag">SNS 트렌드</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 프로젝트 2 -->
+          <article class="project-card" data-project="2" data-category="data">
+            <div class="project-thumb thumb-2">
+              <span class="project-num">02</span>
+              <span class="project-emoji">📊</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">데이터 · 문서화</span>
+              <h3 class="project-title">기초 회계·업무 자동화 정리 노트</h3>
+              <p class="project-summary">
+                전공 및 자격증 학습 내용을 바탕으로 초보자도 쉽게 이해할 수 있도록 핵심 개념과 실무 흐름을 정리했습니다.
+              </p>
+              <div class="project-meta">
+                <span class="mini-tag">학습 아카이브</span>
+                <span class="mini-tag">문서 구조화</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 프로젝트 3 -->
+          <article class="project-card" data-project="3" data-category="web">
+            <div class="project-thumb thumb-3">
+              <span class="project-num">03</span>
+              <span class="project-emoji">💻</span>
+            </div>
+            <div class="project-body">
+              <span class="project-category">웹 제작</span>
+              <h3 class="project-title">반응형 개인 포트폴리오 웹사이트</h3>
+              <p class="project-summary">
+                HTML, CSS, JavaScript만으로 다크모드와 모바일 반응형 레이아웃, 프로젝트 모달을 구현한 웹페이지입니다.
+              </p>
+              <div class="project-meta">
+                <span class="mini-tag">HTML/CSS</span>
+                <span class="mini-tag">JavaScript</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SNS 링크 섹션 -->
+    <section class="section section-alt reveal" id="sns">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Connect</span>
+          <h2 class="section-title">SNS &amp; 채널</h2>
+          <p class="section-subtitle">아래 링크는 예시 주소입니다. 실제 본인 계정 주소로 변경해 사용하세요.</p>
+        </div>
+
+        <div class="sns-grid">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <div class="sns-icon">📸</div>
+            <div class="sns-info">
+              <h3>Instagram</h3>
+              <p>일상 기록 및 숏폼 작업물</p>
+            </div>
+            <span class="sns-arrow">→</span>
+          </a>
+
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <div class="sns-icon">🐙</div>
+            <div class="sns-info">
+              <h3>GitHub</h3>
+              <p>웹 실습 및 코드 아카이브</p>
+            </div>
+            <span class="sns-arrow">→</span>
+          </a>
+
+          <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <div class="sns-icon">▶️</div>
+            <div class="sns-info">
+              <h3>YouTube</h3>
+              <p>영상 편집 및 프로젝트 기록</p>
+            </div>
+            <span class="sns-arrow">→</span>
+          </a>
+
+          <a href="https://section.blog.naver.com" target="_blank" rel="noopener noreferrer" class="sns-card">
+            <div class="sns-icon">📝</div>
+            <div class="sns-info">
+              <h3>Blog</h3>
+              <p>공부 정리 및 회고 포스팅</p>
+            </div>
+            <span class="sns-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 한 줄 방명록 / 응원 메시지 (외부 전송 없음, 브라우저 로컬 테스트용) -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Guestbook</span>
+          <h2 class="section-title">한 줄 메시지</h2>
+          <p class="section-subtitle">서버나 API 없이 현재 브라우저에서만 동작하는 로컬 방명록 예시입니다.</p>
+        </div>
+
+        <div class="guestbook-card">
+          <form id="guestbookForm" class="guestbook-form">
+            <input
+              type="text"
+              id="guestName"
+              placeholder="닉네임 (예: 방문자)"
+              maxlength="20"
+              required
+            />
+            <input
+              type="text"
+              id="guestMsg"
+              placeholder="응원이나 피드백 한 줄을 남겨보세요"
+              maxlength="100"
+              required
+            />
+            <button type="submit" class="btn btn-primary">남기기</button>
+          </form>
+          <ul id="guestbookList" class="guestbook-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="currentYear">2026</span> MyPortfolio. All rights reserved.</p>
+      <p class="footer-note">본 템플릿에는 API 키, 비밀번호, 개인정보가 포함되어 있지 않습니다.</p>
+    </div>
+  </footer>
+
+  <!-- 맨 위로 가기 버튼 -->
+  <button class="back-to-top" id="backToTop" aria-label="맨 위로 이동" title="맨 위로">↑</button>
+
+  <!-- 프로젝트 상세 모달 -->
+  <div class="modal-overlay" id="projectModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+      <span class="modal-badge" id="modalCategory">카테고리</span>
+      <h3 class="modal-title" id="modalTitle">프로젝트 제목</h3>
+      <p class="modal-desc" id="modalDesc">프로젝트 상세 설명</p>
+      <div class="modal-section">
+        <h4>주요 역할 &amp; 진행 내용</h4>
+        <ul id="modalList"></ul>
+      </div>
+      <div class="modal-tags" id="modalTags"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
